@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"echo-category-title-login-fail": "ناکام لاگ ان کوششاں",
+	"echo-category-title-login-success": "انجان آلے توں لاگ ان",
 	"loginnotify-primary-link": "مدد"
 }
